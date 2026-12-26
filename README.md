@@ -128,6 +128,7 @@ Tools
 - [PFA Exporter](https://github.com/mmcs85/PFA-Exporter) - Phaser Flash Asset Exporter  
 - [Phaser sublime package](https://github.com/boniatillo-com/PhaserSublimePackage) - Sublime Text packages for Phaser development  
 - [Texture packer](https://www.codeandweb.com/texturepacker/download)   
+- [Celpix](https://celpix.app/) - Free browser-based sprite sheet packer, animator, BFS slicer, and GIF converter with direct Phaser 3 atlas JSON export (`this.load.atlas()`). Runs locally with no signup.  
 - [Phaser cheat sheet](http://www.html5gamedevs.com/applications/core/interface/file/attachment.php?id=5935)  
 - [Generator phaser coffee script](https://github.com/ozankasikci/generator-phaser-coffeescript-gulp) - A yeoman generator for developing games with Phaser framework using coffeescript and gulp. Browserifies, coffeeifies and live reloads using browser-sync.  
 - [Phase-2-e](https://www.npmjs.com/package/phase-2-e) - End to End testing framework for Phaser. Backed by Nightwatch.  
